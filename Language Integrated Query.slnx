@@ -1,0 +1,11 @@
+<Solution>
+  <Project Path="Language Integrated Query/Language Integrated Query.csproj" />
+  <Project Path="LINQ Tutorial .5 Partion/LINQ Tutorial .5 Partion.csproj" Id="6df08378-9532-437d-bca6-eb6b948139ad" />
+  <Project Path="LINQ Tutorial .6 Quantifiers/LINQ Tutorial .6 Quantifiers.csproj" Id="b8d7fcc8-17b8-47b5-b6f6-a5db57d4e291" />
+  <Project Path="LINQ Tutorial 04 Sorting/LINQ Tutorial 04 Sorting.csproj" Id="17ed3586-bfa9-4a2a-aea8-a628cc83a6b7" />
+  <Project Path="LINQ Tutorial 3.1 Projection/LINQ Tutorial 3.1 Projection.csproj" />
+  <Project Path="LINQ Tutorial.01/LINQ Tutorial.01.csproj" />
+  <Project Path="LINQ Tutorial.02/LINQ Tutorial.02.csproj" />
+  <Project Path="LINQ Tutorial.7 Grouping/LINQ Tutorial.7 Grouping.csproj" Id="849591c5-4431-4d17-b7d6-add68e2f1e3b" />
+  <Project Path="LINQ Tutotrial .9 Join/LINQ Tutotrial .9 Join.csproj" Id="b566a739-c376-4b70-8fb7-15454c1b28fd" />
+</Solution>
